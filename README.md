@@ -1,3 +1,7 @@
+# update
+
+i got rid of the yml files since github actions refuses to update views for some reason. idk why. i am pretty sure i followed the directions, but whatever i suppose.
+
 ## [🚀 GitHub Profile Views Counter](https://github.com/gayanvoice/github-profile-views-counter)
 **GitHub Profile Views Counter** is an opensource project that powered entirely by  `GitHub Actions` to fetch and store insights of repositories.
 It uses `GitHub API` to fetch the insight data of your repositories and commits changes into a separate repository.
